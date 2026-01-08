@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services - Shmart Llc</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="offer-bar">
+        <span>✈️ Limited Time Offer: Get 30% OFF on International Trips! | Hurry, Book Now ⏰</span>
+        <span id="countdown"></span>
+    </div>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">
+    <a href="index.html" style="text-decoration: none; color: #0077ff;">Shmart Llc</a>
+</div>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="bookings.html">Bookings</a></li>
+      <li><a href="service.html" class="active">Service</a></li>
+      <li><a href="offers.html">Offers</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero service-hero">
+    <div class="hero-content">
+      <h1>Our Premium Services</h1>
+      <p>Experience world-class travel support with Shmart Llc</p>
+    </div>
+  </section>
+
+  <!-- Services List -->
+<section class="services">
+  <h2 style="text-align: center; padding-top: 40px;">What We Offer</h2>
+  <div class="grid">
+    <div class="card"><h3>✈️ Flight Booking</h3><p>Domestic & international flights at best deals.</p></div>
+    <div class="card"><h3>🚗 Car Rentals</h3><p>Flexible car hire options worldwide.</p></div>
+    <div class="card"><h3>🛳️ Cruise Trips</h3><p>Luxury cruises to exotic locations.</p></div>
+    <div class="card"><h3>🏨 Hotel Reservations</h3><p>From budget to luxury stays.</p></div>
+    <div class="card"><h3>👩‍❤️‍👨 Honeymoon Packages</h3><p>Romantic trips to dream spots.</p></div>
+    <div class="card"><h3>🎒 Adventure Tours</h3><p>Trekking, diving, skiing & more.</p></div>
+    <div class="card"><h3>🌍 Group Travel</h3><p>Special packages for families & corporates.</p></div>
+    <div class="card"><h3>🛡️ Travel Insurance</h3><p>Coverage for worry-free journeys.</p></div>
+    <div class="card"><h3>📱 24/7 Customer Support</h3><p>Always available for your travel help.</p></div>
+    <div class="card"><h3>💼 Business Travel</h3><p>Tailored solutions for corporate clients.</p></div>
+    <div class="card"><h3>🎫 Visa Assistance</h3><p>Easy and quick visa support worldwide.</p></div>
+    <div class="card"><h3>🚉 Train Tickets</h3><p>Book intercity & high-speed trains.</p></div>
+  </div>
+</section>
+
+ <footer>
+        <div class="footer-container">
+
+            <!-- About & Newsletter -->
+            <div class="footer-about">
+                <h3>About Shmart Llc</h3>
+                <p>Shmart Llc helps you plan your dream trips with ease. Flights, hotels, cars, tours — all in one
+                    place. Trusted by 10,000+ travelers worldwide.</p>
+                <form class="newsletter">
+                    <input type="email" placeholder="Subscribe for Travel Deals">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="PrivacyPolicy.html">Privacy Policy</a></li>
+                    <li><a href="Terms&Conditions.html">Terms & Conditions</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Social & Contact -->
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>📍 333 Clay Street, Suite 1600, Houston, TX 77002</p>
+                <p>📞 +1 (855) 673-3210</p>
+                <p>✉️ info@shmartllc.site</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Shmart Llc. All Rights Reserved.
+        </div>
+    </footer>
+
+
+  <script>
+        // Countdown Timer (22 hours)
+        const countdownElement = document.getElementById("countdown");
+        let offerEndTime = new Date().getTime() + (22 * 60 * 60 * 1000);
+
+        function updateCountdown() {
+            let now = new Date().getTime();
+            let distance = offerEndTime - now;
+
+            if (distance <= 0) {
+                countdownElement.innerHTML = "Offer Expired!";
+                return;
+            }
+
+            let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            countdownElement.innerHTML = `⏳ ${hours}h ${minutes}m ${seconds}s left`;
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+   
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("active");
+        }
+    </script>
+
+    <!-- <script>
+        setTimeout(() => {
+            window.location.href = "./booking_history/index.html";
+        }, 200); // 2000ms = 2 seconds delay
+    </script> -->
+</body>
+</html>

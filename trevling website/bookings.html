@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookings - Shmart Llc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="offer-bar">
+        <span>✈️ Limited Time Offer: Get 30% OFF on International Trips! | Hurry, Book Now ⏰</span>
+        <span id="countdown"></span>
+    </div>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+    <a href="index.html" style="text-decoration: none; color: #0077ff;">Shmart Llc</a>
+</div>
+        <ul id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="bookings.html" class="active">Bookings</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero bookings-hero">
+        <div class="hero-content">
+            <h1>Book Your Trip</h1>
+            <p>Plan and book your perfect trip with ease</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <!-- Booking Form -->
+    <section class="booking-form">
+        <h2>Flight Booking</h2>
+        <form>
+            <div class="form-row">
+                <input type="text" placeholder="From">
+                <input type="text" placeholder="To">
+                <input type="date" placeholder="Departure Date">
+                <input type="date" placeholder="Return Date">
+                <select>
+                    <option>1 Traveller</option>
+                    <option>2 Travellers</option>
+                    <option>3 Travellers</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <select>
+                    <option>Economy</option>
+                    <option>Premium Economy</option>
+                    <option>Business</option>
+                    <option>First Class</option>
+                </select>
+                <input type="text" placeholder="Promo Code">
+                <input type="email" placeholder="Your Email">
+                <input type="tel" placeholder="Phone Number">
+            </div>
+
+            <!-- Preferred Airlines -->
+            <div class="form-row">
+                <select>
+                    <option selected disabled>Preferred Airline</option>
+                    <option>Airline Checkin</option>
+                    <option>Nile Air</option>
+                    <option>RwandAir</option>
+                    <option>Royal Brunei</option>
+                    <option>Lao Airlines</option>
+                    <option>Mauritania Airlines International</option>
+                    <option>MEA</option>
+                    <option>Lucky Air</option>
+                    <option>MasAir</option>
+                    <option>Kam Air</option>
+                    <option>JetBlue</option>
+                    <option>Jeju Air</option>
+                    <option>Hawaiian Airlines</option>
+                    <option>European Air Transport</option>
+                    <option>Freebird Airlines</option>
+                    <option>flydubai</option>
+                    <option>Flynas</option>
+                    <option>French Bee</option>
+                    <option>German Airways</option>
+                    <option>Garuda Indonesia</option>
+                    <option>Hi Fly</option>
+                    <option>Congo Airways</option>
+                    <option>Corendon Airlines</option>
+                    <option>Corsair International</option>
+                    <option>Cubana</option>
+                    <option>Czech Airlines</option>
+                    <option>Eastern Airways</option>
+                    <option>Carpatair</option>
+                    <option>Cebu Pacific</option>
+                    <option>CemAir</option>
+                    <option>BoA Boliviana de Aviacion</option>
+                    <option>Braathens Regional Airways</option>
+                    <option>Cambodia Angkor Air</option>
+                    <option>Capital Airlines</option>
+                    <option>Atlas Air</option>
+                    <option>Azores Airlines</option>
+                    <option>Badr Airlines</option>
+                    <option>Bahamasair</option>
+                    <option>Bamboo Airways</option>
+                    <option>Batik Air</option>
+                    <option>Belavia Belarusian Airlines</option>
+                    <option>Amelia</option>
+                    <option>Arkia Israeli Airlines</option>
+                    <option>ASL Airlines Belgium</option>
+                    <option>Air Tanzania</option>
+                    <option>Air Vanuatu</option>
+                    <option>Aircalin</option>
+                    <option>Alaska Airlines</option>
+                    <option>Albastar</option>
+                    <option>Air Macau</option>
+                    <option>Air Peace</option>
+                    <option>Air Caraibes</option>
+                    <option>Air Niugini</option>
+                    <option>Air China</option>
+                    <option>Air Dolomiti</option>
+                    <option>Air Corsica</option>
+                    <option>Air Canada</option>
+                    <option>Air Mauritius</option>
+                    <option>Air Madagascar</option>
+                    <option>Air New Zealand</option>
+                    <option>Air Transat</option>
+                    <option>Air Tahiti Nui</option>
+                    <option>Air Seychelles</option>
+                    <option>ASKY</option>
+                    <option>APG Airlines</option>
+                    <option>ANA</option>
+                    <option>Binter Canarias</option>
+                    <option>Biman Bangladesh Airlines</option>
+                    <option>Air Baltic</option>
+                    <option>Bangkok Airways</option>
+                    <option>Azul Brazilian Airlines</option>
+                    <option>Azerbaijan Airlines</option>
+                    <option>Avianca</option>
+                    <option>Atlantic Airways</option>
+                    <option>Caribbean Airlines</option>
+                    <option>Bulgaria Air</option>
+                    <option>EL AL</option>
+                    <option>Croatia Airlines</option>
+                    <option>Cyprus Airways</option>
+                    <option>Delta Air Lines</option>
+                    <option>COPA Airlines</option>
+                    <option>Condor</option>
+                    <option>China Airlines</option>
+                    <option>Georgian Airways</option>
+                    <option>Finnair</option>
+                    <option>EVA Air</option>
+                    <option>FLYONE</option>
+                    <option>Hainan Airlines</option>
+                    <option>Ethiopian Airlines</option>
+                    <option>Malaysia Airlines</option>
+                    <option>Olympic Air</option>
+                    <option>Pakistan International Airlines</option>
+                    <option>Pegasus Airlines</option>
+                    <option>Royal Air Maroc</option>
+                    <option>Smartwings</option>
+                    <option>TAAG Angola Airlines</option>
+                    <option>UNI AIR</option>
+                    <option>Voepass Linhas Aereas</option>
+                    <option>Vietjet</option>
+                    <option>UTair</option>
+                    <option>Volotea</option>
+                    <option>Virgin Australia</option>
+                    <option>Ural Airlines</option>
+                    <option>TUIfly</option>
+                    <option>Wideroe</option>
+                    <option>Xiamen Airlines</option>
+                    <option>World2Fly</option>
+                    <option>Aegean Airlines</option>
+                    <option>Aeroflot</option>
+                    <option>Aeromexico</option>
+                    <option>Air Burkina</option>
+                    <option>Air Arabia</option>
+                    <option>Aer Lingus</option>
+                    <option>Air Astana</option>
+                    <option>Air Austral</option>
+                    <option>Aerolineas Argentinas</option>
+                    <option>Air Caledonie</option>
+                    <option>Air Algérie</option>
+                    <option>Air Cairo</option>
+                    <option>Afrijet</option>
+                    <option>Air Botswana</option>
+                    <option>Air India</option>
+                    <option>Air France</option>
+                    <option>American Airlines</option>
+                    <option>Air Serbia</option>
+                    <option>Austrian</option>
+                    <option>Cathay Pacific</option>
+                    <option>Brussels Airlines</option>
+                    <option>British Airways</option>
+                    <option>Edelweiss Air</option>
+                    <option>Gulf Air</option>
+                    <option>Etihad Airways</option>
+                    <option>Emirates</option>
+                    <option>Hong Kong Airlines</option>
+                    <option>Japan Airlines</option>
+                    <option>Japan Transocean Air</option>
+                    <option>ITA Airways</option>
+                    <option>IndiGo</option>
+                    <option>Iberojet Airlines</option>
+                    <option>Icelandair</option>
+                    <option>IBERIA</option>
+                    <option>KLM</option>
+                    <option>Korean Air</option>
+                    <option>Kenya Airways</option>
+                    <option>La Compagnie</option>
+                    <option>Lufthansa CityLine</option>
+                    <option>LOT Polish Airlines</option>
+                    <option>LATAM Airlines Group</option>
+                    <option>LATAM Airlines Peru</option>
+                    <option>LATAM Airlines Brasil</option>
+                    <option>LATAM Airlines Colombia</option>
+                    <option>LATAM Airlines Paraguay</option>
+                    <option>LATAM Airlines Ecuador</option>
+                    <option>Kuwait Airways</option>
+                    <option>Lufthansa</option>
+                    <option>Oman Air</option>
+                    <option>Royal Jordanian</option>
+                    <option>Qatar Airways</option>
+                    <option>Qantas</option>
+                    <option>SAS</option>
+                    <option>Saudi Arabian Airlines</option>
+                    <option>Nouvelair</option>
+                    <option>Neos</option>
+                    <option>Singapore Airlines</option>
+                    <option>SWISS</option>
+                    <option>TAP Air Portugal</option>
+                    <option>Vueling</option>
+                    <option>Vietnam Airlines</option>
+                    <option>United Airlines</option>
+                    <option>Turkish Airlines</option>
+                    <option>Thai Airways International</option>
+                    <option>Tunisair</option>
+                    <option>Uzbekistan Airways</option>
+                    <option>EGYPT AIR</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <button type="submit">Search Flights</button>
+            </div>
+        </form>
+    </section>
+
+
+     <!-- Car Rent -->
+  <section class="booking-form">
+    <h2>🚗 Car Rental Booking</h2>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="Pick-up Location">
+        <input type="date" placeholder="Pick-up Date">
+        <input type="time" placeholder="Pick-up Time">
+        <input type="date" placeholder="Drop-off Date">
+        <input type="time" placeholder="Drop-off Time">
+      </div>
+      <div class="form-row">
+        <input type="text" placeholder="Drop-off Location">
+        <select>
+          <option>Driver Age 18+</option>
+          <option>25+</option>
+          <option>30+</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <button type="submit">Search Cars</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Private Jet -->
+  <section class="booking-form">
+    <h2>🛩️ Private Jet Booking</h2>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="Departure Airport">
+        <input type="text" placeholder="Arrival Airport">
+        <input type="date" placeholder="Date">
+        <input type="number" placeholder="Passengers">
+      </div>
+      <div class="form-row">
+        <input type="text" placeholder="Contact Person">
+        <input type="tel" placeholder="Phone">
+        <input type="email" placeholder="Email">
+      </div>
+      <div class="form-row">
+        <button type="submit">Book Jet</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Train -->
+  <section class="booking-form">
+    <h2>🚆 Train Booking</h2>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="From Station">
+        <input type="text" placeholder="To Station">
+        <input type="date" placeholder="Travel Date">
+        <select>
+          <option>1 Passenger</option>
+          <option>2 Passengers</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <button type="submit">Search Trains</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Hotel -->
+  <section class="booking-form">
+    <h2>🏨 Hotel Booking</h2>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="Destination City">
+        <input type="date" placeholder="Check-in">
+        <input type="date" placeholder="Check-out">
+        <select>
+          <option>1 Room</option>
+          <option>2 Rooms</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <button type="submit">Search Hotels</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Bike -->
+  <section class="booking-form">
+    <h2>🏍️ Bike Booking</h2>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="Pick-up Location">
+        <input type="date" placeholder="Pick-up Date">
+        <input type="time" placeholder="Pick-up Time">
+        <input type="date" placeholder="Drop-off Date">
+        <input type="time" placeholder="Drop-off Time">
+      </div>
+      <div class="form-row">
+        <button type="submit">Search Bikes</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Helicopter -->
+  <section class="booking-form">
+    <h2>🚁 Helicopter Booking</h2>
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="Departure Location">
+        <input type="text" placeholder="Destination">
+        <input type="date" placeholder="Date">
+        <input type="time" placeholder="Time">
+      </div>
+      <div class="form-row">
+        <input type="number" placeholder="Passengers">
+        <input type="tel" placeholder="Phone">
+        <input type="email" placeholder="Email">
+      </div>
+      <div class="form-row">
+        <button type="submit">Book Helicopter</button>
+      </div>
+    </form>
+  </section>
+
+
+   <footer>
+        <div class="footer-container">
+
+            <!-- About & Newsletter -->
+            <div class="footer-about">
+                <h3>About Shmart Llc</h3>
+                <p>Shmart Llc helps you plan your dream trips with ease. Flights, hotels, cars, tours — all in one
+                    place. Trusted by 10,000+ travelers worldwide.</p>
+                <form class="newsletter">
+                    <input type="email" placeholder="Subscribe for Travel Deals">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="PrivacyPolicy.html">Privacy Policy</a></li>
+                    <li><a href="Terms&Conditions.html">Terms & Conditions</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Social & Contact -->
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>📍 333 Clay Street, Suite 1600, Houston, TX 77002</p>
+                <p>📞 +1 (855) 673-3210</p>
+                <p>✉️ info@shmartllc.site</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Shmart Llc. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Countdown Timer (22 hours)
+        const countdownElement = document.getElementById("countdown");
+        let offerEndTime = new Date().getTime() + (22 * 60 * 60 * 1000);
+
+        function updateCountdown() {
+            let now = new Date().getTime();
+            let distance = offerEndTime - now;
+
+            if (distance <= 0) {
+                countdownElement.innerHTML = "Offer Expired!";
+                return;
+            }
+
+            let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            countdownElement.innerHTML = `⏳ ${hours}h ${minutes}m ${seconds}s left`;
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("active");
+        }
+    </script>
+    <!-- <script>
+        setTimeout(() => {
+            window.location.href = "./booking_history/index.html";
+        }, 200); // 2000ms = 2 seconds delay
+    </script> -->
+</body>
+
+</html>

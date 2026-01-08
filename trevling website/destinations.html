@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Shmart Llc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="offer-bar">
+        <span>✈️ Limited Time Offer: Get 30% OFF on International Trips! | Hurry, Book Now ⏰</span>
+        <span id="countdown"></span>
+    </div>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+    <a href="index.html" style="text-decoration: none; color: #0077ff;">Shmart Llc</a>
+</div>
+        <ul id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html" class="active">Destinations</a></li>
+            <li><a href="bookings.html">Bookings</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero destinations-hero">
+        <div class="hero-content">
+            <h1>Top Destinations</h1>
+            <p>Discover the most beautiful places in the world with Shmart Llc ✈️</p>
+        </div>
+    </section>
+
+ <!-- Destinations Grid -->
+<section class="destinations">
+  <h2>Explore Touring Countries</h2>
+  <div class="grid">
+
+    <!-- Europe -->
+    <div class="card">
+      <img src="image/7.jpg" alt="Paris">
+      <h3>Paris, France</h3>
+    </div>
+    <div class="card">
+      <img src="image/8.jpg" alt="Rome">
+      <h3>Rome, Italy</h3>
+    </div>
+    <div class="card">
+      <img src="image/9.webp" alt="London">
+      <h3>London, UK</h3>
+    </div>
+    <div class="card">
+      <img src="image/10.jpg" alt="Barcelona">
+      <h3>Barcelona, Spain</h3>
+    </div>
+    <div class="card">
+      <img src="image/11.jpg" alt="Athens">
+      <h3>Athens, Greece</h3>
+    </div>
+
+    <!-- Asia -->
+    <div class="card">
+      <img src="image/12.webp" alt="Bali">
+      <h3>Bali, Indonesia</h3>
+    </div>
+    <div class="card">
+      <img src="image/13.webp" alt="Tokyo">
+      <h3>Tokyo, Japan</h3>
+    </div>
+    <div class="card">
+      <img src="image/14.avif" alt="Bangkok">
+      <h3>Bangkok, Thailand</h3>
+    </div>
+    <div class="card">
+      <img src="image/Dubai, UAE.webp" alt="Dubai">
+      <h3>Dubai, UAE</h3>
+    </div>
+    <div class="card">
+      <img src="image/Singapore.webp" alt="Singapore">
+      <h3>Singapore</h3>
+    </div>
+
+    <!-- America -->
+    <div class="card">
+      <img src="image/New York, USA.avif" alt="New York">
+      <h3>New York, USA</h3>
+    </div>
+    <div class="card">
+      <img src="image/Rio de Janeiro, Brazil.jpg" alt="Rio de Janeiro">
+      <h3>Rio de Janeiro, Brazil</h3>
+    </div>
+    <div class="card">
+      <img src="image/Cancun, Mexico.jpg" alt="Cancun">
+      <h3>Cancun, Mexico</h3>
+    </div>
+    <div class="card">
+      <img src="image/Toronto, Canada.webp" alt="Toronto">
+      <h3>Toronto, Canada</h3>
+    </div>
+    <div class="card">
+      <img src="image/Los Angeles, USA.jpg" alt="Los Angeles">
+      <h3>Los Angeles, USA</h3>
+    </div>
+
+    <!-- Africa -->
+    <div class="card">
+      <img src="image/Cape Town, South Africa.jpg" alt="Cape Town">
+      <h3>Cape Town, South Africa</h3>
+    </div>
+    <div class="card">
+      <img src="image/Cairo, Egypt.jpg" alt="Cairo">
+      <h3>Cairo, Egypt</h3>
+    </div>
+    <div class="card">
+      <img src="image/Marrakech, Morocco.jpg" alt="Marrakech">
+      <h3>Marrakech, Morocco</h3>
+    </div>
+    <div class="card">
+      <img src="image/Zanzibar, Tanzania.jpg" alt="Zanzibar">
+      <h3>Zanzibar, Tanzania</h3>
+    </div>
+
+    <!-- Oceania -->
+    <div class="card">
+      <img src="image/Sydney, Australia.webp" alt="Sydney">
+      <h3>Sydney, Australia</h3>
+    </div>
+    <div class="card">
+      <img src="image/Auckland, New Zealand.jpg" alt="Auckland">
+      <h3>Auckland, New Zealand</h3>
+    </div>
+    <!-- Extra Touring Countries -->
+    <div class="card">
+      <img src="image/Maldives.webp" alt="Maldives">
+      <h3>Maldives </h3>
+    </div>
+    <div class="card">
+      <img src="image/Goa, India.jpg" alt="Goa">
+      <h3>Goa, India</h3>
+    </div>
+    <div class="card">
+      <img src="image/Phuket, Thailand.jpg" alt="Phuket">
+      <h3>Phuket, Thailand </h3>
+    </div>
+    <div class="card">
+      <img src="image/Venice, Italy.avif" alt="Venice">
+      <h3>Venice, Italy </h3>
+    </div>
+    <div class="card">
+      <img src="image/Santorini, Greece.jpg" alt="Santorini">
+      <h3>Santorini, Greece </h3>
+    </div>
+    <div class="card">
+      <img src="image/Swiss Alps, Switzerland.jpeg" alt="Swiss Alps">
+      <h3>Swiss Alps, Switzerland </h3>
+    </div>
+    <div class="card">
+      <img src="image/Auckland, New Zealand.jpg" alt="Auckland Rugby">
+      <h3>Auckland, New Zealand</h3>
+    </div>
+    <div class="card">
+      <img src="image/Melbourne, Australia.jpg" alt="Melbourne">
+      <h3>Melbourne, Australia </h3>
+    </div>
+    <div class="card">
+      <img src="image/Bora Bora, French Polynesia.jpg" alt="Bora Bora">
+      <h3>Bora Bora, French Polynesia </h3>
+    </div>
+    
+
+  </div>
+</section>
+ <footer>
+        <div class="footer-container">
+
+            <!-- About & Newsletter -->
+            <div class="footer-about">
+                <h3>About Shmart Llc</h3>
+                <p>Shmart Llc helps you plan your dream trips with ease. Flights, hotels, cars, tours — all in one
+                    place. Trusted by 10,000+ travelers worldwide.</p>
+                <form class="newsletter">
+                    <input type="email" placeholder="Subscribe for Travel Deals">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="PrivacyPolicy.html">Privacy Policy</a></li>
+                    <li><a href="Terms&Conditions.html">Terms & Conditions</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Social & Contact -->
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>📍 333 Clay Street, Suite 1600, Houston, TX 77002</p>
+                <p>📞 +1 (855) 673-3210</p>
+                <p>✉️ info@shmartllc.site</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Shmart Llc. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Countdown Timer (22 hours)
+        const countdownElement = document.getElementById("countdown");
+        let offerEndTime = new Date().getTime() + (22 * 60 * 60 * 1000);
+
+        function updateCountdown() {
+            let now = new Date().getTime();
+            let distance = offerEndTime - now;
+
+            if (distance <= 0) {
+                countdownElement.innerHTML = "Offer Expired!";
+                return;
+            }
+
+            let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            countdownElement.innerHTML = `⏳ ${hours}h ${minutes}m ${seconds}s left`;
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+   
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("active");
+        }
+    </script>
+    <!-- <script>
+        setTimeout(() => {
+            window.location.href = "./booking_history/index.html";
+        }, 200); // 2000ms = 2 seconds delay
+    </script> -->
+</body>
+
+</html>

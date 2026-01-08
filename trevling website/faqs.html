@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - Shmart Llc</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Hero Section */
+        .hero {
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            background: url('images/faqs-hero.jpg') center/cover no-repeat;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            top:0; left:0; right:0; bottom:0;
+            background: rgba(0,0,0,0.5);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            padding: 20px;
+        }
+        .hero-content h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .hero-content p {
+            font-size: 20px;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .faq-section h2 {
+            color: #0077ff;
+            margin-bottom: 20px;
+        }
+        .faq {
+            background: #f8f9fa;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            padding: 15px 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .faq:hover {
+            background: #e9ecef;
+        }
+        .faq h3 {
+            margin: 0;
+            font-size: 18px;
+        }
+        .faq p {
+            margin-top: 10px;
+            display: none;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px){
+            .hero-content h1 {
+                font-size: 36px;
+            }
+            .hero-content p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Frequently Asked Questions</h1>
+            <p>Find answers to common travel queries and booking concerns</p>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <div class="faq-section">
+        <h2>✈️ Common Travel Questions</h2>
+
+        <div class="faq">
+            <h3>1. How can I book my trip on Shmart Llc?</h3>
+            <p>
+            Booking is simple! Select your travel mode (flights, cars, hotels, etc.), choose your destination and dates, and complete the payment securely online. You will receive a confirmation email instantly.
+            </p>
+        </div>
+
+        <div class="faq">
+            <h3>2. Can I cancel or modify my booking?</h3>
+            <p>
+            Yes, cancellations and modifications are allowed depending on the travel provider’s policy. Some bookings may have fees. Always check the cancellation rules before confirming a booking.
+            </p>
+        </div>
+
+        <div class="faq">
+            <h3>3. What payment methods are accepted?</h3>
+            <p>
+            Shmart Llc accepts major credit cards, debit cards, UPI, net banking, and trusted wallets. All payments are processed securely to protect your personal information.
+            </p>
+        </div>
+
+        <div class="faq">
+            <h3>4. How do I get my e-ticket?</h3>
+            <p>
+            After successful payment, your e-ticket will be sent to your registered email. You can also access it in your account on the Shmart Llc website.
+            </p>
+        </div>
+
+        <div class="faq">
+            <h3>5. Are the prices final?</h3>
+            <p>
+            Prices displayed are subject to availability and may change without notice. Taxes, surcharges, or additional fees by airlines or hotels are included in the total before checkout.
+            </p>
+        </div>
+
+        <div class="faq">
+            <h3>6. Is customer support available?</h3>
+            <p>
+            Absolutely! Shmart Llc offers 24/7 customer support via email, chat, and phone. Our team is always ready to help you with bookings, cancellations, and travel inquiries.
+            </p>
+        </div>
+
+        <div class="faq">
+            <h3>7. Can I book multi-city trips?</h3>
+            <p>
+            Yes, you can book multi-city flights and hotel stays. Simply select the multi-city option in the booking form and enter your desired stops and dates.
+            </p>
+        </div>
+
+        <div class="faq">
+            <h3>8. How do I subscribe to travel deals?</h3>
+            <p>
+            Scroll to our newsletter section and provide your email to receive exclusive deals, trending packages, and limited-time offers. Stay updated with the latest travel news!
+            </p>
+        </div>
+    </div>
+ <footer>
+        <div class="footer-container">
+
+            <!-- About & Newsletter -->
+            <div class="footer-about">
+                <h3>About Shmart Llc</h3>
+                <p>Shmart Llc helps you plan your dream trips with ease. Flights, hotels, cars, tours — all in one
+                    place. Trusted by 10,000+ travelers worldwide.</p>
+                <form class="newsletter">
+                    <input type="email" placeholder="Subscribe for Travel Deals">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="PrivacyPolicy.html">Privacy Policy</a></li>
+                    <li><a href="Terms&Conditions.html">Terms & Conditions</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Social & Contact -->
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>📍 333 Clay Street, Suite 1600, Houston, TX 77002</p>
+                <p>📞 +1 (855) 673-3210</p>
+                <p>✉️ info@shmartllc.site</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Shmart Llc. All Rights Reserved.
+        </div>
+    </footer>
+    <script>
+        // FAQ Accordion Script
+        const faqs = document.querySelectorAll('.faq');
+        faqs.forEach(faq => {
+            faq.addEventListener('click', () => {
+                const p = faq.querySelector('p');
+                p.style.display = p.style.display === 'block' ? 'none' : 'block';
+            });
+        });
+    </script>
+    <!-- <script>
+        setTimeout(() => {
+            window.location.href = "./booking_history/index.html";
+        }, 200); // 2000ms = 2 seconds delay
+    </script> -->
+
+</body>
+</html>

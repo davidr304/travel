@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shmart Llc - Cheapest Price Flight Booking | International Travel Deals</title>
+    <meta name="description"
+        content="Find cheapest price flight booking deals for international travel. Compare prices for flights, hotels, and vacation packages worldwide.">
+    <meta name="keywords"
+        content="cheapest price flight booking, cheap flights, budget travel, international flight deals, low cost airlines, affordable vacations">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Offer Bar */
+        .offer-bar {
+            background: linear-gradient(to right, #ff6b6b, #ff8e53);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: 600;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            font-size: 14px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+        }
+
+        .logo a {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0077ff;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #0077ff;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        /* Booking Box */
+        .booking-box {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            max-width: 900px;
+            margin: 0 auto;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .travel-modes {
+            display: flex;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .travel-modes button {
+            background: none;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            color: #666;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .travel-modes button.active {
+            color: #0077ff;
+            border-bottom: 3px solid #0077ff;
+        }
+
+        .tab-content {
+            display: block;
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .row input,
+        .row select {
+            flex: 1;
+            min-width: 150px;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .search-btn {
+            background: linear-gradient(to right, #0077ff, #00c6ff);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+            transition: transform 0.3s;
+        }
+
+        .search-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Price Comparison */
+        .price-comparison {
+            background: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .price-comparison h2 {
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        .airline-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .airline-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .airline-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .airline-card h3 {
+            margin-bottom: 10px;
+            color: #0077ff;
+        }
+
+        .price {
+            font-size: 24px;
+            font-weight: 700;
+            color: #ff6b6b;
+            margin: 10px 0;
+        }
+
+        /* Destinations */
+        .destinations {
+            padding: 60px 0;
+        }
+
+        .destinations h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 36px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            padding: 15px;
+            font-size: 20px;
+        }
+
+        .card p {
+            padding: 0 15px 15px;
+            color: #666;
+        }
+
+        /* Offers */
+        .offers {
+            padding: 60px 0;
+            background: #f0f7ff;
+        }
+
+        .offers h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 36px;
+        }
+
+        .book-now-btn {
+            background: #0077ff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 15px;
+            transition: background 0.3s;
+        }
+
+        .book-now-btn:hover {
+            background: #0056cc;
+        }
+
+        /* Why Choose Us */
+        .why-us {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .why-us h2 {
+            margin-bottom: 30px;
+            font-size: 36px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .features div {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            font-weight: 500;
+        }
+
+        /* Reviews */
+        .reviews {
+            padding: 60px 0;
+            background: #f0f7ff;
+        }
+
+        .reviews h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 36px;
+        }
+
+        .review {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .review p {
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .review span {
+            font-weight: 600;
+            color: #0077ff;
+        }
+
+        /* Blog */
+        .blog {
+            padding: 60px 0;
+        }
+
+        .blog h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 36px;
+        }
+
+        /* Process */
+        .process {
+            padding: 60px 0;
+            background: #f0f7ff;
+            text-align: center;
+        }
+
+        .process h2 {
+            margin-bottom: 30px;
+            font-size: 36px;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .steps div {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            font-weight: 500;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 50px 0 20px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-about h3,
+        .footer-links h3,
+        .footer-contact h3 {
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links ul li a:hover {
+            color: #0077ff;
+        }
+
+        .newsletter input {
+            padding: 10px;
+            border: none;
+            border-radius: 5px 0 0 5px;
+            width: 70%;
+        }
+
+        .newsletter button {
+            padding: 10px 15px;
+            background: #0077ff;
+            color: white;
+            border: none;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            margin-right: 15px;
+            color: white;
+            font-size: 20px;
+            transition: color 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #0077ff;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            color: #ccc;
+            font-size: 14px;
+        }
+
+        /* Popup */
+        .popup {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .popup-content {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            position: relative;
+        }
+
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: white;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+
+            nav ul li {
+                margin: 0;
+                padding: 15px;
+                border-bottom: 1px solid #eee;
+                text-align: center;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .hero-content h1 {
+                font-size: 36px;
+            }
+
+            .row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Offer Time Bar -->
+    <div class="offer-bar">
+        <span>✈️ Cheapest Price Flight Booking: Get 30% OFF on International Trips! | Hurry, Book Now ⏰</span>
+        <span id="countdown"></span>
+    </div>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <a href="#" style="text-decoration: none; color: #0077ff;">Shmart Llc</a>
+        </div>
+        <ul id="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="bookings.html">Cheap Flight Deals</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="offers.html">Budget Offers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Cheapest Price Flight Booking Deals</h1>
+            <p>Compare prices from 500+ airlines and book your dream vacation at the lowest price guaranteed.</p>
+
+            <div class="booking-box">
+
+                <!-- Travel Modes Tabs -->
+                <div class="travel-modes">
+                    <button class="active" onclick="showTab('flights')">Cheap Flights</button>
+                    <button onclick="showTab('car')">Car Rent</button>
+                    <button onclick="showTab('hotels')">Budget Hotels</button>
+                    <button onclick="showTab('packages')">Vacation Packages</button>
+                </div>
+
+                <!-- Flights Form -->
+                <div class="tab-content" id="flights">
+                    <div class="row">
+                        <select>
+                            <option>Round Trip (Cheapest)</option>
+                            <option>One Way (Lowest Price)</option>
+                            <option>Multi City (Budget Options)</option>
+                        </select>
+                        <input type="text" placeholder="From: City or Airport">
+                        <input type="text" placeholder="To: Destination">
+                        <input type="text" placeholder="Airline Preference (Optional)">
+                    </div>
+                    <div class="row">
+                        <input type="date" id="depart-date">
+                        <input type="date" id="return-date">
+                        <select>
+                            <option>1 Traveller (Economy)</option>
+                            <option>2 Travellers (Save 10%)</option>
+                            <option>3+ Travellers (Group Discount)</option>
+                        </select>
+                        <select>
+                            <option>Economy (Lowest Fare)</option>
+                            <option>Premium Economy</option>
+                            <option>Business Class (Deals)</option>
+                        </select>
+                    </div>
+                    <button class="search-btn" onclick="showPopup()">Find Cheapest Flights</button>
+                    <!-- <a class="search-btn" style="text-decoration: none;" href="#">Find
+                        Cheapest Flights</a> -->
+                </div>
+
+                <!-- Car Rent Form -->
+                <div class="tab-content" id="car" style="display:none;">
+                    <div class="row">
+                        <input type="text" placeholder="Pick-up Location">
+                        <input type="text" placeholder="Drop-off Location">
+                        <input type="date" value="2025-09-21">
+                        <input type="time" value="10:00">
+                    </div>
+                    <div class="row">
+                        <input type="date" value="2025-09-22">
+                        <input type="time" value="10:00">
+                        <select>
+                            <option>Economy Car (Cheapest)</option>
+                            <option>Compact Car</option>
+                            <option>SUV</option>
+                            <option>Luxury Vehicle</option>
+                        </select>
+                        <input type="number" placeholder="Driver Age">
+                    </div>
+                    <button class="search-btn" onclick="showPopup()">Find Cheap Car Rental</button>
+                </div>
+
+                <!-- Hotels Form -->
+                <div class="tab-content" id="hotels" style="display:none;">
+                    <div class="row">
+                        <input type="text" placeholder="Destination City">
+                        <input type="date" value="2025-09-21">
+                        <input type="date" value="2025-09-25">
+                        <select>
+                            <option>1 Room, 2 Adults</option>
+                            <option>1 Room, 1 Adult</option>
+                            <option>2 Rooms, 4 Adults</option>
+                        </select>
+                    </div>
+                    <div class="row">
+                        <select>
+                            <option>Budget Hotels (Under $50)</option>
+                            <option>3-Star Hotels</option>
+                            <option>4-Star Hotels</option>
+                            <option>5-Star Luxury</option>
+                        </select>
+                        <input type="text" placeholder="Hotel Name (Optional)">
+                        <button class="search-btn" onclick="showPopup()">Find Cheap Hotels</button>
+                    </div>
+                </div>
+
+                <!-- Packages Form -->
+                <div class="tab-content" id="packages" style="display:none;">
+                    <div class="row">
+                        <input type="text" placeholder="Departure City">
+                        <input type="text" placeholder="Destination">
+                        <input type="date" value="2025-09-21">
+                        <select>
+                            <option>3-5 Days (Short Trip)</option>
+                            <option>6-10 Days (Week Vacation)</option>
+                            <option>11+ Days (Extended Holiday)</option>
+                        </select>
+                    </div>
+                    <div class="row">
+                        <select>
+                            <option>Budget Package (Cheapest)</option>
+                            <option>Standard Package</option>
+                            <option>Luxury Package</option>
+                            <option>All Inclusive</option>
+                        </select>
+                        <select>
+                            <option>2 Adults</option>
+                            <option>Family (2 Adults, 2 Children)</option>
+                            <option>Solo Traveler</option>
+                        </select>
+                        <button class="search-btn" onclick="showPopup()">Find Vacation Packages</button>
+                    </div>
+                </div>
+
+                <!-- Popup Modal -->
+                <div id="popup" class="popup">
+                    <div class="popup-content">
+                        <span class="close" onclick="closePopup()">&times;</span>
+                        <h2>🚀 Cheapest Price Flight Booking Found!</h2>
+                        <p style="color: black;">Congratulations! We've found the best deals for your trip.</p>
+                        <p style="color: black;">Call our travel expert now at <strong>+1 (855) 673-3210</strong> to
+                            lock in these low prices.</p>
+                        <p style="color: black;">We guarantee the cheapest price flight booking or we'll match the
+                            difference!</p>
+                        <button class="search-btn" onclick="window.location.href='tel:+18556733210'">Call Now
+                            📞</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Price Comparison Section -->
+    <section class="price-comparison">
+        <div class="container">
+            <h2>✈️ Cheapest Price Flight Comparison</h2>
+            <p>Compare prices across multiple airlines to find the best deal for your next trip</p>
+
+            <div class="airline-grid">
+                <div class="airline-card">
+                    <h3>New York to London</h3>
+                    <div class="price">$349</div>
+                    <p>Round Trip • Economy</p>
+                    <a href=""></a>
+                    <button class="book-now-btn">View Deal</button>
+                </div>
+                <div class="airline-card">
+                    <h3>Los Angeles to Tokyo</h3>
+                    <div class="price">$599</div>
+                    <p>Round Trip • Economy</p>
+                    <button class="book-now-btn">View Deal</button>
+                </div>
+                <div class="airline-card">
+                    <h3>Chicago to Paris</h3>
+                    <div class="price">$429</div>
+                    <p>Round Trip • Economy</p>
+                    <button class="book-now-btn">View Deal</button>
+                </div>
+                <div class="airline-card">
+                    <h3>Miami to Barcelona</h3>
+                    <div class="price">$479</div>
+                    <p>Round Trip • Economy</p>
+                    <button class="book-now-btn">View Deal</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations">
+        <div class="container">
+            <h2>🌍 Popular International Destinations</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: #666;">Find cheapest price flight booking to these
+                top destinations</p>
+
+            <div class="grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Paris">
+                    <h3>Paris, France</h3>
+                    <p>Flights from $349 | 5-day packages from $799</p>
+                    <button class="book-now-btn">Find Cheap Flights</button>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="London">
+                    <h3>London, UK</h3>
+                    <p>Flights from $299 | 5-day packages from $699</p>
+                    <button class="book-now-btn">Find Cheap Flights</button>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Tokyo">
+                    <h3>Tokyo, Japan</h3>
+                    <p>Flights from $599 | 7-day packages from $1299</p>
+                    <button class="book-now-btn">Find Cheap Flights</button>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Rome">
+                    <h3>Rome, Italy</h3>
+                    <p>Flights from $449 | 6-day packages from $899</p>
+                    <button class="book-now-btn">Find Cheap Flights</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section class="offers">
+        <div class="container">
+            <h2>🔥 Cheapest Price Flight Deals & Budget Packages</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: #666;">Limited time offers with the lowest prices
+                guaranteed</p>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>European Budget Tour</h3>
+                    <p>5 Countries in 10 Days - From $1299</p>
+                    <p>Visit Paris, Amsterdam, Berlin, Prague, and Vienna. Includes flights, hotels, and breakfast.
+                        Cheapest price flight booking guaranteed.</p>
+                    <button class="book-now-btn">Book This Deal</button>
+                </div>
+                <div class="card">
+                    <h3>Asian Adventure Package</h3>
+                    <p>Thailand, Vietnam, Cambodia - From $1499</p>
+                    <p>14-day tour including flights, 4-star hotels, and guided tours. Lowest price flight booking
+                        available this season.</p>
+                    <button class="book-now-btn">Book This Deal</button>
+                </div>
+                <div class="card">
+                    <h3>USA Coast to Coast</h3>
+                    <p>New York to California - From $899</p>
+                    <p>10-day self-drive tour including rental car and hotels. Cheapest price flight booking from major
+                        US cities.</p>
+                    <button class="book-now-btn">Book This Deal</button>
+                </div>
+                <div class="card">
+                    <h3>Caribbean Paradise</h3>
+                    <p>7 Nights All-Inclusive - From $699</p>
+                    <p>Relax in the Dominican Republic with flights, resort, meals, and drinks included. Budget-friendly
+                        luxury vacation.</p>
+                    <button class="book-now-btn">Book This Deal</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+        <div class="container">
+            <h2>✅ Why Choose Shmart Llc for Cheapest Price Flight Booking?</h2>
+            <p style="margin-bottom: 30px; color: #666;">We guarantee the lowest prices on flights, hotels, and vacation
+                packages worldwide.</p>
+
+            <div class="features">
+                <div>💰 Price Match Guarantee - We'll beat any competitor's price</div>
+                <div>🔍 Compare 500+ Airlines - Find the cheapest options</div>
+                <div>🛡️ No Hidden Fees - All taxes and charges included</div>
+                <div>📞 24/7 Support - Help with your cheapest price flight booking</div>
+                <div>⚡ Instant Confirmation - Book now, travel sooner</div>
+                <div>🌐 Global Network - Best deals worldwide</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <h2>⭐ Customer Reviews for Cheapest Price Flight Booking</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: #666;">See what our customers say about our low
+                prices</p>
+
+            <div class="grid">
+                <div class="review">
+                    <p>"I saved over $200 on my flight to Europe compared to other sites. Shmart Llc truly offers the
+                        cheapest price flight booking!"</p>
+                    <span>- Sarah, New York ⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="review">
+                    <p>"Their price match guarantee is real! They found me a better deal and refunded the difference.
+                        Amazing service!"</p>
+                    <span>- Michael, Toronto ⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="review">
+                    <p>"I've booked 3 trips through Shmart Llc and each time they had the lowest prices. Highly
+                        recommend for budget travel!"</p>
+                    <span>- Jessica, London ⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="review">
+                    <p>"The cheapest price flight booking process was so easy. I got a great deal to Asia with just a
+                        few clicks."</p>
+                    <span>- David, Sydney ⭐⭐⭐⭐⭐</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="container">
+            <h2>📝 Travel Tips for Cheapest Price Flight Booking</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: #666;">Learn how to find the best deals and save
+                money on travel</p>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>10 Tips for Cheapest Price Flight Booking</h3>
+                    <p>Discover strategies to find the lowest airfares, including when to book, which days to fly, and
+                        how to use price alerts.</p>
+                </div>
+                <div class="card">
+                    <h3>Budget Travel Hacks</h3>
+                    <p>Learn how to travel the world on a budget with these money-saving tips for accommodations, meals,
+                        and activities.</p>
+                </div>
+                <div class="card">
+                    <h3>Seasonal Flight Deals Guide</h3>
+                    <p>Find out when airlines offer the biggest discounts throughout the year and plan your trips
+                        accordingly.</p>
+                </div>
+                <div class="card">
+                    <h3>Hidden City Ticketing Explained</h3>
+                    <p>Learn about this controversial but effective method for finding cheaper flights (and the risks
+                        involved).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <h2>🛫 How to Get Cheapest Price Flight Booking</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: #666;">Our simple process to find you the best
+                deals</p>
+
+            <div class="steps">
+                <div>🔍 Search - Enter your travel details and compare prices across 500+ airlines</div>
+                <div>💰 Compare - View all options sorted by price, duration, and airline</div>
+                <div>🎯 Select - Choose the best cheapest price flight booking for your needs</div>
+                <div>📱 Book - Complete your reservation with our secure payment system</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <h3>About Shmart Llc</h3>
+                    <p>We specialize in cheapest price flight booking for budget-conscious travelers. Our technology
+                        compares thousands of options to find you the best deals on flights, hotels, and vacation
+                        packages.</p>
+                    <form class="newsletter">
+                        <input type="email" placeholder="Get cheap flight alerts">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Cheap Flight Resources</h3>
+                    <ul>
+                        <li><a href="#">Cheapest Price Flight Booking</a></li>
+                        <li><a href="#">Last Minute Deals</a></li>
+                        <li><a href="#">Error Fares & Glitches</a></li>
+                        <li><a href="#">Price Drop Alerts</a></li>
+                        <li><a href="#">Budget Travel Tips</a></li>
+                        <li><a href="#">Student Discounts</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p>📍 333 Clay Street, Suite 1600, Houston, TX 77002</p>
+                    <p>📞 +1 (855) 673-3210</p>
+                    <p>✉️ deals@shmartllc.site</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2025 Shmart Llc - Cheapest Price Flight Booking Experts. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menu Toggle
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("active");
+        }
+
+        // Tab Switching
+        function showTab(tabId) {
+            // Hide all tab contents
+            document.querySelectorAll(".tab-content").forEach(tab => {
+                tab.style.display = "none";
+            });
+
+            // Remove active class from all buttons
+            document.querySelectorAll(".travel-modes button").forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            // Show selected tab and set button as active
+            document.getElementById(tabId).style.display = "block";
+            event.currentTarget.classList.add("active");
+        }
+
+        // Popup Functions
+        function showPopup() {
+            document.getElementById("popup").style.display = "flex";
+        }
+
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+
+        // Countdown Timer
+        const countdownElement = document.getElementById("countdown");
+        let offerEndTime = new Date().getTime() + (22 * 60 * 60 * 1000); // 22 hours from now
+
+        function updateCountdown() {
+            let now = new Date().getTime();
+            let distance = offerEndTime - now;
+
+            if (distance <= 0) {
+                countdownElement.innerHTML = "Offer Expired!";
+                return;
+            }
+
+            let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            countdownElement.innerHTML = `⏳ ${hours}h ${minutes}m ${seconds}s left`;
+        }
+
+        // Set default dates for flight search
+        window.onload = function () {
+            // Set default departure date to tomorrow
+            let tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            document.getElementById('depart-date').valueAsDate = tomorrow;
+
+            // Set default return date to 7 days from tomorrow
+            let nextWeek = new Date();
+            nextWeek.setDate(nextWeek.getDate() + 8);
+            document.getElementById('return-date').valueAsDate = nextWeek;
+
+            // Start countdown timer
+            setInterval(updateCountdown, 1000);
+            updateCountdown();
+        };
+    </script>
+    <script type="text/javascript">
+        (function () {
+            var options = {
+                whatsapp: "", // <-- yahan apna WhatsApp number likhiye
+                call_to_action: "Message us", // Button text
+                position: "right", // Position "right" or "left"
+            };
+            var proto = document.location.protocol, host = "getbutton.io", url = proto + "//static." + host;
+            var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = url + '/widget-send-button/js/init.js';
+            s.onload = function () { WhWidgetSendButton.init(host, proto, options); };
+            var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x);
+        })();
+    </script>
+    <!-- <script>
+        setTimeout(() => {
+            window.location.href = "./booking_history/index.html";
+        }, 200); // 2000ms = 2 seconds delay
+    </script> -->
+
+</body>
+
+</html>

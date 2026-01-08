@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Shmart Llc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Offer Bar -->
+    <div class="offer-bar">
+        <span>✈️ Limited Time Offer: Get 30% OFF on International Trips! | Hurry, Book Now ⏰</span>
+        <span id="countdown"></span>
+    </div>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+    <a href="index.html" style="text-decoration: none; color: #0077ff;">Shmart Llc</a>
+</div>
+        <ul id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="bookings.html">Bookings</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero contact-hero">
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>We’d love to hear from you! Get in touch for bookings, queries, or support.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-container">
+            <!-- Contact Form -->
+            <form class="contact-form">
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="email" placeholder="Your Email Address" required>
+                <input type="text" placeholder="Subject" required>
+                <textarea placeholder="Write your message here..." rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h3>📍 Our Office</h3>
+                <p>333 Clay Street, Suite 1600, <br> Houston, TX 77002</p>
+
+                <h3>📞 Call Us</h3>
+                <p>+1 (855) 673-3210</p>
+
+                <h3>📧 Email</h3>
+                <p>info@shmartllc.site</p>
+
+
+                <h3>⏰ Working Hours</h3>
+                <p>We are available 24/7</p>
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="footer-container">
+
+            <!-- About & Newsletter -->
+            <div class="footer-about">
+                <h3>About Shmart Llc</h3>
+                <p>Shmart Llc helps you plan your dream trips with ease. Flights, hotels, cars, tours — all in one
+                    place. Trusted by 10,000+ travelers worldwide.</p>
+                <form class="newsletter">
+                    <input type="email" placeholder="Subscribe for Travel Deals">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="PrivacyPolicy.html">Privacy Policy</a></li>
+                    <li><a href="Terms&Conditions.html">Terms & Conditions</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Social & Contact -->
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>📍 333 Clay Street, Suite 1600, Houston, TX 77002</p>
+                <p>📞 +1 (855) 673-3210</p>
+                <p>✉️ info@shmartllc.site</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Shmart Llc. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Countdown Timer (22 hours)
+        const countdownElement = document.getElementById("countdown");
+        let offerEndTime = new Date().getTime() + (22 * 60 * 60 * 1000);
+
+        function updateCountdown() {
+            let now = new Date().getTime();
+            let distance = offerEndTime - now;
+
+            if (distance <= 0) {
+                countdownElement.innerHTML = "Offer Expired!";
+                return;
+            }
+
+            let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            let minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            let seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            countdownElement.innerHTML = `⏳ ${hours}h ${minutes}m ${seconds}s left`;
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("active");
+        }
+    </script>
+
+    <!-- <script>
+        setTimeout(() => {
+            window.location.href = "./booking_history/index.html";
+        }, 200); // 2000ms = 2 seconds delay
+    </script> -->
+</body>
+
+</html>
